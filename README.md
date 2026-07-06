@@ -1,4 +1,4 @@
 # github-demo
 This is a Practice GitHub Demo Repo
 <br>
-Author - Srikanth kanukolanu
+Author - Srikanth (Developer)
